@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>onchange Example</title>
+</head>
+<body>
+
+<input type="text" id="name" onchange="ch()">
+<p id="nn">Sharan</p>
+</body>
+<script>
+function ch() {
+    let value = document.getElementById("name").value;
+    document.getElementById("nn").innerHTML=value;
+}
+</script>
+
+</html>
